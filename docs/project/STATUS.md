@@ -2,21 +2,23 @@
 
 # Launch Monitor Data Project Status
 
-Last reviewed by project-steward on 2026-11-23. GitHub shows no open issues or
-pull requests. Since the 2026-10-28 review, PRs #88-#90 merged (2026-11-01,
-2026-11-08, 2026-11-15); all three synced fleet-managed agent guidance and did
-not advance the DV-8 or DV-18 plans. Issues #8 and #18 remain closed as
+Last reviewed by project-steward on 2026-12-06. GitHub shows no open issues.
+Since the 2026-11-23 review, only PR #91 (the prior steward status refresh)
+merged (2026-11-23). One pull request is open: #92, the weekly bot sync of
+fleet-managed agent guidance (opened 2026-12-06, `quality-gate` passing); it
+does not touch the DV-8 or DV-18 plans. Issues #8 and #18 remain closed as
 `not_planned` (2026-10-14); that disposition does not complete their deferred
-validations. The owner catalog and plans are unchanged since the prior review
-and validate cleanly
+validations. The owner catalog and plans are unchanged since 2026-09-22 and
+validate cleanly
 (`python3 -m shared_scripts.deferred_validation --repo-root .`), with both
 records deferred and their Board decisions pending. Planning check:
 `python3 -m shared_scripts.deferred_planning docs/development/planning`.
 
-CI on `main` is green: the latest three `Validate Public Boundary` runs
-(#41264705855, #42438143233, #43667326093; 2026-11-01 to 2026-11-15) all
-succeeded. The Runner Dashboard summary reports no other active work on this
-repository and no hold affecting it. These two scopes are external
+CI on `main` is green: the latest four `Validate Public Boundary` runs
+(#41264705855, #42438143233, #43667326093, #45180467139; 2026-11-01 to
+2026-11-23) all succeeded. The local Runner Dashboard API did not respond
+during this review, so Barb turnover, inventory and hold data were not
+available; GitHub shows no other active work on this repository. These two scopes are external
 dependencies, not a whole-repository progress assessment.
 
 ## Progress
@@ -38,12 +40,12 @@ rights-holder evidence.
 
 ## Decisions Needed
 
-The resourcing decisions below first appeared 2026-09-23 and are 61 days old
+The resourcing decisions below first appeared 2026-09-23 and are 74 days old
 as of this review, past the 14-day proposal age limit. They are architectural
-Board questions under the steward playbook. For the third straight review, no
+Board questions under the steward playbook. For the fourth straight review, no
 `submit_proposal` fleet tool was available to this session: it is not exposed,
 there is no `shared_scripts.board_proposals` module in this checkout, and the
-dashboard `/api/staff/board` endpoint returned no data. No proposal was
+local Runner Dashboard API did not respond. No proposal was
 submitted and none is claimed. The catalog continues to record both decisions
 as pending.
 
